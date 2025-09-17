@@ -1,0 +1,63 @@
+.left{
+    text-transform: uppercase;
+    border: 6px dotted rgb(7, 65, 255);
+    border-left-style: double;
+    padding-top:  80px;
+    padding-bottom: 80px;
+}
+ .right{
+    text-transform: uppercase;
+   border : 6px dotted rgb(255, 7, 7);
+    text-align: left;
+    background: linear-gradient(to right,rgb(0, 255, 0), rgb(0, 68, 255));
+}
+.rust{
+    color: rgb(218, 10, 45);
+border: 3px solid rgb(251, 255, 7);
+background: linear-gradient(to right,rgb(0, 204, 255), rgb(255, 230, 0));
+list-style-position: inside;
+}
+span{
+    color: rgb(255, 0, 234);
+    border: 3px solid rgb(0, 204, 255);
+    background-color: rgba(99, 134, 0, 0.404);
+    font-weight: bold;
+    font-size: 20px;
+}
+ol{
+    list-style: none;
+     font-weight: bold;
+     font-size: 21px;
+}
+ol li{
+    color: blue;
+  font-weight: bold;
+     font-size: 21px;
+     text-shadow: 5px 5px 5px darkred;
+}
+div{
+    background-color: aquamarine;
+    border-top: solid 10px  darkcyan;
+    border-bottom: dashed 10px darkgoldenrod;
+}
+ img{
+    width: 300px;
+    display: block;
+    margin-bottom: 10px;
+ }
+ .pvz{
+    opacity: 0.5;
+ }
+ .pvz2{
+    border: 10px dotted royalblue;
+    box-sizing: border-box;
+ }
+ .best-pet{
+    color: deepskyblue;
+
+ }
+ .pet{
+   background-color: goldenrod;
+   margin-bottom: 10px;
+ }
+ 
